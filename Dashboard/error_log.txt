@@ -1,0 +1,16 @@
+[03-Sep-2025 12:55:58 Europe/Berlin] No campus found for warefare user ID: 7
+[10-Sep-2025 21:22:36 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'u.deleted_at' in 'where clause' in C:\xampp\htdocs\hostelms\Dashboard\fetch_users.php:63
+Stack trace:
+#0 C:\xampp\htdocs\hostelms\Dashboard\fetch_users.php(63): mysqli->prepare('SELECT COUNT(*)...')
+#1 {main}
+  thrown in C:\xampp\htdocs\hostelms\Dashboard\fetch_users.php on line 63
+[10-Sep-2025 21:24:34 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'u.deleted_at' in 'where clause' in C:\xampp\htdocs\hostelms\Dashboard\fetch_users.php:63
+Stack trace:
+#0 C:\xampp\htdocs\hostelms\Dashboard\fetch_users.php(63): mysqli->prepare('SELECT COUNT(*)...')
+#1 {main}
+  thrown in C:\xampp\htdocs\hostelms\Dashboard\fetch_users.php on line 63
+[10-Sep-2025 21:24:37 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'u.deleted_at' in 'where clause' in C:\xampp\htdocs\hostelms\Dashboard\fetch_users.php:63
+Stack trace:
+#0 C:\xampp\htdocs\hostelms\Dashboard\fetch_users.php(63): mysqli->prepare('SELECT COUNT(*)...')
+#1 {main}
+  thrown in C:\xampp\htdocs\hostelms\Dashboard\fetch_users.php on line 63

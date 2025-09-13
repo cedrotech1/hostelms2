@@ -1,0 +1,332 @@
+[12-Sep-2025 20:16:07 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224003788
+    [password] => 12345678
+)
+
+[12-Sep-2025 20:16:07 Europe/Berlin] Processing login for regnumber: 224003788
+[12-Sep-2025 20:16:07 Europe/Berlin] Login successful, session data: Array
+(
+    [student_id] => 1
+    [student_regnumber] => 224003788
+    [student_name] => ABAHO                          DERRICK
+    [student_email] => 
+    [student_campus] => huye
+    [student_college] => CASS
+    [student_school] => 
+    [student_program] => 
+    [student_year] => 2
+    [student_gender] => M
+    [student_status] => 4.PROGRESS
+    [student_intake] => 
+    [student_disability] => 
+)
+
+[12-Sep-2025 20:16:07 Europe/Berlin] Sending response: {"status":"success","message":"Login successful","data":[]}
+[12-Sep-2025 20:17:23 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224003788
+    [password] => 12345678
+)
+
+[12-Sep-2025 20:17:23 Europe/Berlin] Processing login for regnumber: 224003788
+[12-Sep-2025 20:17:23 Europe/Berlin] Login successful, session data: Array
+(
+    [student_id] => 1
+    [student_regnumber] => 224003788
+    [student_name] => ABAHO                          DERRICK
+    [student_email] => 
+    [student_campus] => huye
+    [student_college] => CASS
+    [student_school] => 
+    [student_program] => 
+    [student_year] => 2
+    [student_gender] => M
+    [student_status] => 4.PROGRESS
+    [student_intake] => 
+    [student_disability] => 
+)
+
+[12-Sep-2025 20:17:23 Europe/Berlin] Sending response: {"status":"success","message":"Login successful","data":[]}
+[12-Sep-2025 20:18:29 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224003788
+    [password] => 12345678
+)
+
+[12-Sep-2025 20:18:29 Europe/Berlin] Processing login for regnumber: 224003788
+[12-Sep-2025 20:18:29 Europe/Berlin] Login successful, session data: Array
+(
+    [student_id] => 1
+    [student_regnumber] => 224003788
+    [student_name] => ABAHO                          DERRICK
+    [student_email] => 
+    [student_campus] => huye
+    [student_college] => CASS
+    [student_school] => 
+    [student_program] => 
+    [student_year] => 2
+    [student_gender] => M
+    [student_status] => 4.PROGRESS
+    [student_intake] => 
+    [student_disability] => 
+)
+
+[12-Sep-2025 20:18:29 Europe/Berlin] Sending response: {"status":"success","message":"Login successful","data":[]}
+[12-Sep-2025 20:19:06 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224003788
+    [password] => 12345678
+)
+
+[12-Sep-2025 20:19:06 Europe/Berlin] Processing login for regnumber: 224003788
+[12-Sep-2025 20:19:07 Europe/Berlin] Login successful, session data: Array
+(
+    [student_id] => 1
+    [student_regnumber] => 224003788
+    [student_name] => ABAHO                          DERRICK
+    [student_email] => 
+    [student_campus] => huye
+    [student_college] => CASS
+    [student_school] => 
+    [student_program] => 
+    [student_year] => 2
+    [student_gender] => M
+    [student_status] => 4.PROGRESS
+    [student_intake] => 
+    [student_disability] => 
+)
+
+[12-Sep-2025 20:19:07 Europe/Berlin] Sending response: {"status":"success","message":"Login successful","data":[]}
+[12-Sep-2025 21:09:47 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => k
+    [password] => m
+)
+
+[12-Sep-2025 21:09:47 Europe/Berlin] Processing login for regnumber: k
+[12-Sep-2025 21:09:48 Europe/Berlin] Sending response: {"status":"error","message":"Invalid registration number or password","data":[]}
+[12-Sep-2025 21:15:26 Europe/Berlin] Login successful for user: cio@ur.ac.rw
+[12-Sep-2025 22:44:26 Europe/Berlin] Login successful for user: guwiringiye@ur.ac.rw
+[12-Sep-2025 23:26:59 Europe/Berlin] Login successful for user: sindayiheba.thomas@gmail.com
+[12-Sep-2025 23:35:31 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => get_user_details
+    [regnumber] => 224003788
+)
+
+[12-Sep-2025 23:35:31 Europe/Berlin] Processing get_user_details for regnumber: 224003788
+[12-Sep-2025 23:35:31 Europe/Berlin] Sending response: {"status":"success","message":"User details found","data":{"user":{"names":"ABAHO                          DERRICK","regnumber":"224003788","gender":"M","campus":"huye","college":"CASS","school":null,"program":null,"yearofstudy":"2","nid":"1199980226452017","phone":null,"nid_masked":"\u2022\u2022\u2022\u2022\u20222017","phone_masked":""},"campuses":[{"id":"1","name":"huye","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"2","name":"gikondo","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"3","name":"nyarugenge","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"4","name":"remera","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"5","name":"busogo","createdBy":"1","updatedBy":"24","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-09-05 10:31:47"},{"id":"6","name":"nyagatare","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"7","name":"rukara","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"8","name":"rwamagana","createdBy":"1","updatedBy":"1","createdAt":"2025-08-31 16:11:12","updatedAt":"2025-09-02 14:27:40"}]}}
+[12-Sep-2025 23:38:13 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => verify_identity
+    [regnumber] => 224003788
+    [nid] => 1199980226452017
+)
+
+[12-Sep-2025 23:38:13 Europe/Berlin] Processing verify_identity for regnumber: 224003788
+[12-Sep-2025 23:38:13 Europe/Berlin] Session data after setting: Array
+(
+    [reset_verified] => 1
+    [reset_regnumber] => 224003788
+    [reset_name] => ABAHO                          DERRICK
+)
+
+[12-Sep-2025 23:38:13 Europe/Berlin] Sending response: {"status":"success","message":"Identity verified","data":{"name":"ABAHO                          DERRICK","regnumber":"224003788","campus":"huye","college":"CASS","school":null,"program":null,"yearofstudy":"2","gender":"M"}}
+[12-Sep-2025 23:39:32 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => reset_password
+    [new_password] => 12345678
+    [confirm_password] => 12345678
+)
+
+[12-Sep-2025 23:39:32 Europe/Berlin] Processing reset_password request
+[12-Sep-2025 23:39:32 Europe/Berlin] Session data: Array
+(
+    [loggedin] => 1
+    [email] => sindayiheba.thomas@gmail.com
+    [role] => wadden
+    [id] => 43
+    [campus] => 1
+    [reset_regnumber] => 224003788
+    [reset_verified] => 1
+    [reset_name] => ABAHO                          DERRICK
+)
+
+[12-Sep-2025 23:39:32 Europe/Berlin] Password reset successful for regnumber: 224003788
+[12-Sep-2025 23:39:32 Europe/Berlin] Sending response: {"status":"success","message":"Password has been reset successfully. You can now login with your new password.","data":[]}
+[12-Sep-2025 23:39:54 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224003788
+    [password] => 12345678
+)
+
+[12-Sep-2025 23:39:54 Europe/Berlin] Processing login for regnumber: 224003788
+[12-Sep-2025 23:39:54 Europe/Berlin] Login successful, session data: Array
+(
+    [student_id] => 1
+    [student_regnumber] => 224003788
+    [student_name] => ABAHO                          DERRICK
+    [student_email] => 
+    [student_campus] => huye
+    [student_college] => CASS
+    [student_school] => 
+    [student_program] => 
+    [student_year] => 2
+    [student_gender] => M
+    [student_status] => 4.PROGRESS
+    [student_intake] => 
+    [student_disability] => 
+)
+
+[12-Sep-2025 23:39:54 Europe/Berlin] Sending response: {"status":"success","message":"Login successful","data":[]}
+[13-Sep-2025 10:30:53 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224006027
+    [password] => 1234
+)
+
+[13-Sep-2025 10:30:53 Europe/Berlin] Processing login for regnumber: 224006027
+[13-Sep-2025 10:30:54 Europe/Berlin] PHP Deprecated:  password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated in C:\xampp\htdocs\hostelms\reset_password.php on line 163
+[13-Sep-2025 10:30:54 Europe/Berlin] Sending response: {"status":"error","message":"Invalid registration number or password","data":[]}
+[13-Sep-2025 10:31:55 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224006027
+    [password] => 1234
+)
+
+[13-Sep-2025 10:31:55 Europe/Berlin] Processing login for regnumber: 224006027
+[13-Sep-2025 10:31:55 Europe/Berlin] PHP Deprecated:  password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated in C:\xampp\htdocs\hostelms\reset_password.php on line 163
+[13-Sep-2025 10:31:55 Europe/Berlin] Sending response: {"status":"error","message":"Invalid registration number or password","data":[]}
+[13-Sep-2025 11:45:01 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224006027
+    [password] => 12345678
+)
+
+[13-Sep-2025 11:45:01 Europe/Berlin] Processing login for regnumber: 224006027
+[13-Sep-2025 11:45:01 Europe/Berlin] PHP Deprecated:  password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated in C:\xampp\htdocs\hostelms\reset_password.php on line 163
+[13-Sep-2025 11:45:01 Europe/Berlin] Sending response: {"status":"error","message":"Invalid registration number or password","data":[]}
+[13-Sep-2025 11:45:04 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224006027
+    [password] => 123456789
+)
+
+[13-Sep-2025 11:45:04 Europe/Berlin] Processing login for regnumber: 224006027
+[13-Sep-2025 11:45:04 Europe/Berlin] PHP Deprecated:  password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated in C:\xampp\htdocs\hostelms\reset_password.php on line 163
+[13-Sep-2025 11:45:04 Europe/Berlin] Sending response: {"status":"error","message":"Invalid registration number or password","data":[]}
+[13-Sep-2025 11:45:23 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224003788
+    [password] => 123456789
+)
+
+[13-Sep-2025 11:45:23 Europe/Berlin] Processing login for regnumber: 224003788
+[13-Sep-2025 11:45:24 Europe/Berlin] Sending response: {"status":"error","message":"Invalid registration number or password","data":[]}
+[13-Sep-2025 11:45:26 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224003788
+    [password] => 12345678
+)
+
+[13-Sep-2025 11:45:26 Europe/Berlin] Processing login for regnumber: 224003788
+[13-Sep-2025 11:45:27 Europe/Berlin] Login successful, session data: Array
+(
+    [student_id] => 1
+    [student_regnumber] => 224003788
+    [student_name] => ABAHO                          DERRICK
+    [student_email] => 
+    [student_campus] => huye
+    [student_college] => CASS
+    [student_school] => 
+    [student_program] => 
+    [student_year] => 2
+    [student_gender] => M
+    [student_status] => 4.PROGRESS
+    [student_intake] => 
+    [student_disability] => 
+)
+
+[13-Sep-2025 11:45:27 Europe/Berlin] Sending response: {"status":"success","message":"Login successful","data":[]}
+[13-Sep-2025 18:20:53 Europe/Berlin] Login failed for email: cedrickhakuzimana@gmail.com. Error: Incorrect email or password.
+[13-Sep-2025 18:21:01 Europe/Berlin] Login successful for user: cedrickhakuzimana@gmail.com
+[13-Sep-2025 18:22:10 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => get_user_details
+    [regnumber] => 224003788
+)
+
+[13-Sep-2025 18:22:10 Europe/Berlin] Processing get_user_details for regnumber: 224003788
+[13-Sep-2025 18:22:10 Europe/Berlin] Sending response: {"status":"success","message":"User details found","data":{"user":{"names":"ABAHO                          DERRICK","regnumber":"224003788","gender":"M","campus":"huye","college":"CASS","school":null,"program":null,"yearofstudy":"2","nid":"1199980226452017","phone":null,"nid_masked":"\u2022\u2022\u2022\u2022\u20222017","phone_masked":""},"campuses":[{"id":"1","name":"huye","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"2","name":"gikondo","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"3","name":"nyarugenge","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"4","name":"remera","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"5","name":"busogo","createdBy":"1","updatedBy":"24","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-09-05 10:31:47"},{"id":"6","name":"nyagatare","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"7","name":"rukara","createdBy":"1","updatedBy":"1","createdAt":"2025-06-24 14:11:44","updatedAt":"2025-06-24 14:12:34"},{"id":"8","name":"rwamagana","createdBy":"1","updatedBy":"1","createdAt":"2025-08-31 16:11:12","updatedAt":"2025-09-02 14:27:40"}]}}
+[13-Sep-2025 18:22:18 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => verify_identity
+    [regnumber] => 224003788
+    [nid] => 1199980226452017
+)
+
+[13-Sep-2025 18:22:18 Europe/Berlin] Processing verify_identity for regnumber: 224003788
+[13-Sep-2025 18:22:18 Europe/Berlin] Session data after setting: Array
+(
+    [reset_verified] => 1
+    [reset_regnumber] => 224003788
+    [reset_name] => ABAHO                          DERRICK
+)
+
+[13-Sep-2025 18:22:18 Europe/Berlin] Sending response: {"status":"success","message":"Identity verified","data":{"name":"ABAHO                          DERRICK","regnumber":"224003788","campus":"huye","college":"CASS","school":null,"program":null,"yearofstudy":"2","gender":"M"}}
+[13-Sep-2025 18:22:29 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => reset_password
+    [new_password] => 12345678
+    [confirm_password] => 12345678
+)
+
+[13-Sep-2025 18:22:29 Europe/Berlin] Processing reset_password request
+[13-Sep-2025 18:22:29 Europe/Berlin] Session data: Array
+(
+    [reset_regnumber] => 224003788
+    [reset_verified] => 1
+    [reset_name] => ABAHO                          DERRICK
+)
+
+[13-Sep-2025 18:22:29 Europe/Berlin] Password reset successful for regnumber: 224003788
+[13-Sep-2025 18:22:29 Europe/Berlin] Sending response: {"status":"success","message":"Password has been reset successfully. You can now login with your new password.","data":[]}
+[13-Sep-2025 18:22:53 Europe/Berlin] Reset Password Request: Array
+(
+    [step] => login
+    [regnumber] => 224003788
+    [password] => 12345678
+)
+
+[13-Sep-2025 18:22:53 Europe/Berlin] Processing login for regnumber: 224003788
+[13-Sep-2025 18:22:54 Europe/Berlin] Login successful, session data: Array
+(
+    [student_id] => 1
+    [student_regnumber] => 224003788
+    [student_name] => ABAHO                          DERRICK
+    [student_email] => 
+    [student_campus] => huye
+    [student_college] => CASS
+    [student_school] => 
+    [student_program] => 
+    [student_year] => 2
+    [student_gender] => M
+    [student_status] => 4.PROGRESS
+    [student_intake] => 
+    [student_disability] => 
+)
+
+[13-Sep-2025 18:22:54 Europe/Berlin] Sending response: {"status":"success","message":"Login successful","data":[]}
